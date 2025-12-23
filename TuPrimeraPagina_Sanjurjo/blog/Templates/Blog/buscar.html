@@ -1,0 +1,16 @@
+{% extends 'blog/base.html' %}
+
+{% block contenido %}
+<h2>Buscar Post</h2>
+
+<form method="get">
+    {{ form.as_p }}
+    <button type="submit">Buscar</button>
+</form>
+
+<ul>
+{% for post in posts %}
+    <li>{{ post.titulo }}</li>
+{% endfor %}
+</ul>
+{% endblock %}
